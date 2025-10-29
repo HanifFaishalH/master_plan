@@ -10,7 +10,6 @@
 ### ✅ Praktikum 1: Dasar State dengan Model-View
 
 
-
 ![Praktikum 1](assets/Praktikum1.gif)
 
 ---
