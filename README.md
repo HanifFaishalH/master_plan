@@ -9,7 +9,11 @@
 
 ### ✅ Praktikum 1: Dasar State dengan Model-View
 
-
+![data_layer.png](assets/data_layer.png)
+![main (1).png](assets/main%20(1).png)
+![plan.png](assets/plan.png)
+![plan_screen.png](assets/plan_screen.png)
+![task.png](assets/task.png)
 ![Praktikum 1](assets/Praktikum1.gif)
 
 ---
@@ -37,3 +41,4 @@ Dari hasil gif ini, kode tersebut digunakan untuk membuat list untuk plan. Hasil
 
 ---
 
+### ✅ Praktikum 2: Mengelola Data Layer dengan InheritedWidget dan InheritedNotifier
