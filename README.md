@@ -42,3 +42,28 @@ Dari hasil gif ini, kode tersebut digunakan untuk membuat list untuk plan. Hasil
 ---
 
 ### ✅ Praktikum 2: Mengelola Data Layer dengan InheritedWidget dan InheritedNotifier
+
+![planProvider.png](assets/planProvider.png)
+![plan_2.png](assets/plan_2.png)
+![plan_screen_2.png](assets/plan_screen_2.png)
+![main_2.png](assets/main_2.png)
+![praktikum 2](assets/praktikum2.gif)
+
+### ✅ Praktikum 2: InheritedWidget
+
+1. Jelaskan mana yang dimaksud InheritedWidget pada langkah 1 tersebut! Mengapa yang digunakan InheritedNotifier? 
+
+InheritedWidget adalah mekanisme bawaan flutter untuk membagikan data ke seluruh widget di bawahnya dalam tree tanpa harus meneruskan data lewat konstruktor. InheritedNotifier digunakan karena dapat mendengarkan perubahan dari sebuah Listenable seperti ValueNotifier dan otomatis memperbarui widget saat anak datanya berubah.
+
+2. Jelaskan maksud dari method di langkah 3 pada praktikum tersebut! Mengapa dilakukan demikian?
+
+Kode completedCount digunakan untuk memberi tahu berapa banyak tugas yang sudah diselesaikan. Kode completenessMessage digunakan untuk menampilkan ringkasan progres tugas dalam satu Plan.
+
+3. Lakukan capture hasil dari Langkah 9 berupa GIF, kemudian jelaskan apa yang telah Anda buat!
+
+![praktikum 2](assets/praktikum2.gif)
+
+Dari hasil screen capture, kode ini menambahkan status plan yang sudah dijalankan. Dari gif ini, ada 3 daftar rencana. Jika checkbox dari salah satu rencana diklik, progres dari 0 out of 3 menjadi 1 out of 3.
+
+---
+
