@@ -67,3 +67,18 @@ Dari hasil screen capture, kode ini menambahkan status plan yang sudah dijalanka
 
 ---
 
+### ✅ Praktikum 3: Membuat State di Multiple Screens
+
+![main(3).png](assets/main%283%29.png)
+![plan_creator_screen.png](assets/plan_creator_screen.png)
+![plan_provider(3).png](assets/plan_provider%283%29.png)
+![plan_screen(3).png](assets/plan_screen%283%29.png)
+
+![Praktikum3.gif](assets/Praktikum3.gif)
+
+### ✅ Tugas Praktikum 3: State di Multiple Screens
+
+![img.png](img.png)
+
+Diagram tersebut menjelaskan perpindahan halaman dari Daftar rencana(PlanCreatorScreen) menuju halaman rincian satu rencana(Plan Screen) dengan menggunakan Navigator Push.
+
